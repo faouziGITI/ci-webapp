@@ -1,1 +1,1 @@
-<p>Version 2: Automatisation CI/CD reussie !</p>
+<p>Preuve en direct pour le professeur !</p>
